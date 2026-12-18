@@ -41,10 +41,10 @@ It provides insights into movie genres, ratings, runtime, budgets, revenue, prof
 ## 📸 Dashboard Screenshots
 
 ### Dashboard 1 – Movie Overview
-![Dashboard 1](dashboard1.png)
+![Dashboard 1](https://github.com/chethnaM/Movie-OTT-Content-Analytics/blob/main/Screenshot%202026-09-10%20092232.png)
 
 ### Dashboard 2 – Detailed Analysis
-![Dashboard 2](dashboard2.png)
+![Dashboard 2]()
 
 ## 📈 Key Insights
 - Drama and Comedy are among the most represented genres.
